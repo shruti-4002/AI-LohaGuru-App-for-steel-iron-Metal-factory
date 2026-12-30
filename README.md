@@ -1,4 +1,4 @@
-> **Live Demo:** [https://lohaguru.vercel.app](https://lohaguru.vercel.app)  
+ # Live Demo:  [https://lohaguru.vercel.app](https://lohaguru.vercel.app)  
 > **Backend API Health:** [https://ai-lohaguru-app-for-steel-iron-metal.onrender.com/api/health/](https://ai-lohaguru-app-for-steel-iron-metal.onrender.com/api/health/)
 
 # LohaGuru — AI-Powered Foundry & Melt Shop Management Platform
